@@ -1,6 +1,6 @@
 # Cozy Match
 
-Cozy Match, katmanlı tahta ve 7 kutulu tepsi mekaniğiyle React Native, Expo SDK 55 ve SQLite kullanılarak geliştirilmiş 6 bölümlük 3'lü eşleştirme mobil oyunudur.
+Cozy Match, katmanlı tahta ve 7 kutulu tepsi mekaniğiyle React Native, Expo SDK 58 ve SQLite kullanılarak geliştirilmiş 6 bölümlük 3'lü eşleştirme mobil oyunudur.
 
 ## Özellikler
 
